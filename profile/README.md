@@ -1,4 +1,4 @@
-## Immersion
+## ImmersionLab @ UIUC
 *Immersing computation, dynamics, geometry, and architected structures into fluid flows*
 
 <!--
