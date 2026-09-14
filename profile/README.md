@@ -1,5 +1,5 @@
 ## Immersion
-*computation, dynamics, geometry, and architected structures into fluid flows*
+*Immersing computation, dynamics, geometry, and architected structures into fluid flows*
 
 <!--
 
